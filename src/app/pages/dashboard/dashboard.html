@@ -1,0 +1,162 @@
+<div class="container mt-4">
+
+    <h2 class="text-center mb-4">
+        Personal Notes Dashboard
+    </h2>
+
+    <div class="row g-3">
+
+        <div class="col-md-3">
+
+            <div class="card text-center shadow-sm">
+
+                <div class="card-body">
+
+                    <h5>Total Notes</h5>
+
+                    <h2 class="text-primary">
+                        {{ stats?.totalNotes }}
+                    </h2>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-3">
+
+            <div class="card text-center shadow-sm">
+
+                <div class="card-body">
+
+                    <h5>Study Notes</h5>
+
+                    <h2 class="text-success">
+                        {{ stats?.studyNotes }}
+                    </h2>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-3">
+
+            <div class="card text-center shadow-sm">
+
+                <div class="card-body">
+
+                    <h5>Work Notes</h5>
+
+                    <h2 class="text-warning">
+                        {{ stats?.workNotes }}
+                    </h2>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-3">
+
+            <div class="card text-center shadow-sm">
+
+                <div class="card-body">
+
+                    <h5>Personal Notes</h5>
+
+                    <h2 class="text-danger">
+                        {{ stats?.personalNotes }}
+                    </h2>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="row mt-4">
+
+        <div class="col-md-6">
+
+            <div class="card shadow-sm">
+
+                <div class="card-header bg-primary text-white">
+
+                    Favorite Notes
+
+                </div>
+
+                <div class="card-body text-center">
+
+                    <h1 class="text-warning">
+
+                        ⭐ {{ stats?.favoriteNotes }}
+
+                    </h1>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-6">
+
+            <div class="card shadow-sm">
+
+                <div class="card-header bg-success text-white">
+
+                    Recent Notes
+
+                </div>
+
+                <div class="card-body">
+
+                    <ul class="list-group">
+
+                        <li
+                            *ngFor="let note of stats?.recentNotes"
+                            class="list-group-item">
+
+                            {{ note.title }}
+
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+    <div class="container mt-4">
+
+    <button
+        class="btn btn-primary"
+        routerLink="/add-note">
+
+        Add Note
+
+    </button>
+
+     </div>
+         <div class="container mt-4">
+
+    <button
+        class="btn btn-primary"
+        routerLink="/note-list">
+
+        View Notes
+
+    </button>
+
+     </div>
+    </div>
+
+</div>
